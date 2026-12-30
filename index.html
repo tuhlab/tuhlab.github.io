@@ -5,9 +5,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tuh Lab</title>
+<title>Tuh Lab · Agència de màrqueting</title>
 <meta name="claude:search" content="Web d'una agència de màrqueting amb menú, portada amb una estrella 3D interactiva, sis àrees de serveis que s'amplien al centre en passar-hi el cursor, filosofia de treball, preguntes freqüents i formulari de contacte. Disseny editorial en granat i blanc trencat amb tipografia DM Sans. Lloc web corporatiu, landing page d'agència creativa.">
+<meta name="description" content="Tuh Lab és una agència de màrqueting i moviment creatiu: estratègia, branding, contingut, màrqueting digital, publicitat i tecnologia.">
 <link rel="canonical" href="https://tuhlab.github.io/">
+<link rel="alternate" hreflang="it" href="https://tuhlab.github.io/?lang=it">
+<link rel="alternate" hreflang="en" href="https://tuhlab.github.io/?lang=en">
+<link rel="alternate" hreflang="es" href="https://tuhlab.github.io/?lang=es">
+<link rel="alternate" hreflang="ca" href="https://tuhlab.github.io/?lang=ca">
 <meta property="og:title" content="Tuh Lab · Marketing Agency">
 <meta property="og:url" content="https://tuhlab.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -17,61 +22,62 @@
 <svg class="sprite" aria-hidden="true"><defs><path id="st" d="M50 0C54 36 64 46 100 50C64 54 54 64 50 100C46 64 36 54 0 50C36 46 46 36 50 0Z"/></defs></svg>
 <nav><div class="in">
 <a class="logo" href="#inici"><svg class="star" viewBox="0 0 100 100"><use href="#st" fill="currentColor"/></svg>Tuh Lab<small>MARKETING AGENCY</small></a>
-<ul><li><a href="#qui-som">Qui som</a></li><li><a href="#serveis">Serveis</a></li><li><a href="#per-que">Per què Tuh Lab</a></li><li><a href="#faq">FAQ</a></li></ul>
-<a class="btn w" href="#contacte">Parlem</a>
-<button id="mb" type="button" aria-label="Menú" aria-expanded="false" aria-controls="mm"><span></span></button>
-</div><div id="mm"><a href="#qui-som">Qui som</a><a href="#serveis">Serveis</a><a href="#per-que">Per què Tuh Lab</a><a href="#contacte">Contacte</a><a href="#faq">FAQ</a></div></nav>
+<ul><li><a href="#qui-som" data-t="nav.about">Qui som</a></li><li><a href="#serveis" data-t="nav.svc">Serveis</a></li><li><a href="#per-que" data-t="nav.why">Per què Tuh Lab</a></li><li><a href="#faq">FAQ</a></li></ul>
+<select id="lang" aria-label="Idioma" data-ta="lang"><option value="ca">CA</option><option value="es">ES</option><option value="en">EN</option><option value="it">IT</option></select>
+<a class="btn w" href="#contacte" data-t="talk">Parlem</a>
+<button id="mb" type="button" aria-label="Menú" data-ta="menu" aria-expanded="false" aria-controls="mm"><span></span></button>
+</div><div id="mm"><a href="#qui-som" data-t="nav.about">Qui som</a><a href="#serveis" data-t="nav.svc">Serveis</a><a href="#per-que" data-t="nav.why">Per què Tuh Lab</a><a href="#contacte" data-t="nav.contact">Contacte</a><a href="#faq">FAQ</a></div></nav>
 
 <header class="band hero" id="inici"><div class="in m">
 <div>
-<div class="lbl lt">Agència i moviment creatiu · Girona</div>
-<h1>Creativitat.<br>Estratègia.<br>Comunicació.</h1>
-<p>Donem forma a idees i construïm missatges amb identitat pròpia, per a marques i projectes en què creiem.</p>
-<div class="cta"><a class="btn w" href="#contacte">Explica'ns el teu projecte</a><a class="btn o" href="#serveis">Veure serveis</a></div>
+<div class="lbl lt" data-t="hero.lbl">Agència i moviment creatiu · Girona</div>
+<h1 data-th="hero.h1">Creativitat.<br>Estratègia.<br>Comunicació.</h1>
+<p data-t="hero.p">Donem forma a idees i construïm missatges amb identitat pròpia, per a marques i projectes en què creiem.</p>
+<div class="cta"><a class="btn w" href="#contacte" data-t="hero.c1">Explica'ns el teu projecte</a><a class="btn o" href="#serveis" data-t="hero.c2">Veure serveis</a></div>
 </div>
-<div id="stage" aria-label="Estrella de Tuh Lab en 3D">
+<div id="stage" aria-label="Estrella de Tuh Lab en 3D" data-ta="star.aria">
 <svg viewBox="-20 -20 140 140" id="flat"><use href="#st" fill="#F5F5F2"/></svg>
-<span class="hint" hidden>Arrossega per girar l'estrella</span>
+<span class="hint" hidden data-t="star.hint">Arrossega per girar l'estrella</span>
 </div>
 </div>
 <div class="in tag"><span><b>Strategy</b> · Branding · Creative · Digital · Growth · Technology</span><span>@tuhlab.cc</span></div>
 </header>
 
 <section class="band about" id="qui-som"><div class="in">
-<div><div class="lbl">Qui som</div><h2>Una agència nascuda a Girona el 2025.</h2></div>
+<div><div class="lbl" data-t="nav.about">Qui som</div><h2 data-t="about.h2">Una agència nascuda a Girona el 2025.</h2></div>
 <div>
-<p class="big">Treballem entre l'estratègia, la creativitat i la comunicació per donar forma a idees i construir missatges amb identitat pròpia.</p>
+<p class="big" data-t="about.big">Treballem entre l'estratègia, la creativitat i la comunicació per donar forma a idees i construir missatges amb identitat pròpia.</p>
 <div class="cols">
-<div><h3>Com treballem</h3><p>Col·laborem amb marques i projectes en què creiem, compartint-ne la visió i apostant pel seu potencial.</p></div>
-<div><h3>Amb qui</h3><p>Ens impliquem en propostes amb identitat, coherència i una raó de ser. Empreses, emprenedors i marques amb ganes de créixer.</p></div>
+<div><h3 data-t="about.h3a">Com treballem</h3><p data-t="about.pa">Col·laborem amb marques i projectes en què creiem, compartint-ne la visió i apostant pel seu potencial.</p></div>
+<div><h3 data-t="about.h3b">Amb qui</h3><p data-t="about.pb">Ens impliquem en propostes amb identitat, coherència i una raó de ser. Empreses, emprenedors i marques amb ganes de créixer.</p></div>
 </div>
 </div>
 </div></section>
 
 <section class="band svc" id="serveis"><div class="in">
-<div class="top"><div><div class="lbl">Serveis</div><h2>Sis àrees, una sola direcció.</h2></div>
-<p>Pots contractar un servei concret o una solució integral que connecti diferents àrees del negoci. Passa el cursor per sobre d'una àrea (o toca-la al mòbil) per veure tots els serveis.</p></div>
+<div class="top"><div><div class="lbl" data-t="nav.svc">Serveis</div><h2 data-t="svc.h2">Sis àrees, una sola direcció.</h2></div>
+<p data-t="svc.p">Pots contractar un servei concret o una solució integral que connecti diferents àrees del negoci. Passa el cursor per sobre d'una àrea (o toca-la al mòbil) per veure tots els serveis.</p></div>
 <div class="grid" id="grid"></div>
 </div></section>
 
 <section class="band phil"><svg class="bgstar" viewBox="0 0 100 100"><use href="#st" fill="#F5F5F2"/></svg>
-<div class="in"><div class="lbl lt">Filosofia de treball</div>
-<blockquote>No treballem amb fórmules predefinides.</blockquote>
-<p>Cada empresa té una realitat, uns objectius i unes necessitats diferents. Per això, cada projecte es desenvolupa amb una estratègia pròpia.</p>
+<div class="in"><div class="lbl lt" data-t="phil.lbl">Filosofia de treball</div>
+<blockquote data-t="phil.q">No treballem amb fórmules predefinides.</blockquote>
+<p data-t="phil.p">Cada empresa té una realitat, uns objectius i unes necessitats diferents. Per això, cada projecte es desenvolupa amb una estratègia pròpia.</p>
 </div></section>
 
 <section class="band why" id="per-que"><div class="in">
-<div class="lbl">Per què Tuh Lab</div><h2>El que ens fa diferents.</h2>
+<div class="lbl" data-t="nav.why">Per què Tuh Lab</div><h2 data-t="why.h2">El que ens fa diferents.</h2>
 <div id="why"></div>
 </div></section>
 
 <section class="band contact" id="contacte"><div class="in">
 <div>
-<div class="lbl lt">Contacte</div>
-<h2>Donem forma a la teva pròxima gran idea.</h2>
-<p class="lead">Cada gran projecte comença amb una conversa. Explica'ns què tens en ment, quins són els teus objectius i com t'agradaria fer evolucionar el teu negoci.</p>
+<div class="lbl lt" data-t="nav.contact">Contacte</div>
+<h2 data-t="ct.h2">Donem forma a la teva pròxima gran idea.</h2>
+<p class="lead" data-t="ct.lead">Cada gran projecte comença amb una conversa. Explica'ns què tens en ment, quins són els teus objectius i com t'agradaria fer evolucionar el teu negoci.</p>
 <div class="links">
-<a id="em" href="#contacte" data-u="tuhbusiness" data-d="gmail.com">Correu electrònic <span>Escriu-nos</span></a>
+<a id="em" href="#contacte" data-u="tuhbusiness" data-d="gmail.com"><i data-t="ct.email">Correu electrònic</i> <span>Escriu-nos</span></a>
 <a href="https://www.instagram.com/tuhlab.cc/" target="_blank" rel="noopener noreferrer">Instagram <span>@tuhlab.cc ↗</span></a>
 <a href="https://www.tiktok.com/@tuhlab.cc" target="_blank" rel="noopener noreferrer">TikTok <span>@tuhlab.cc ↗</span></a>
 <a href="https://www.facebook.com/profile.php?id=61588371137316" target="_blank" rel="noopener noreferrer">Facebook <span>Tuh Lab ↗</span></a>
@@ -79,32 +85,33 @@
 </div>
 <form id="f" novalidate>
 <div class="two">
-<label class="f">Nom de l'empresa<input type="text" id="empresa" name="empresa" maxlength="100" autocomplete="organization"></label>
-<label class="f">Nom i cognoms *<input type="text" id="nom" name="nom" maxlength="100" autocomplete="name" required></label>
+<label class="f"><span data-t="f.company">Nom de l'empresa</span><input type="text" id="empresa" name="empresa" maxlength="100" autocomplete="organization"></label>
+<label class="f"><span data-t="f.name">Nom i cognoms *</span><input type="text" id="nom" name="nom" maxlength="100" autocomplete="name" required></label>
 </div>
 <div class="two">
-<label class="f">Telèfon *<input type="tel" id="tel" name="tel" maxlength="20" inputmode="tel" autocomplete="tel" required></label>
-<label class="f">Correu electrònic<input type="email" id="mail" name="mail" maxlength="120" autocomplete="email"></label>
+<label class="f"><span data-t="f.phone">Telèfon *</span><input type="tel" id="tel" name="tel" maxlength="20" inputmode="tel" autocomplete="tel" required></label>
+<label class="f"><span data-t="f.mail">Correu electrònic</span><input type="email" id="mail" name="mail" maxlength="120" autocomplete="email"></label>
 </div>
-<fieldset><legend>Quins serveis t'interessen?</legend><div class="chips" id="chips"></div></fieldset>
-<label class="f">Explica'ns el projecte<textarea id="msg" name="msg" maxlength="2000"></textarea></label>
+<fieldset><legend data-t="f.svc">Quins serveis t'interessen?</legend><div class="chips" id="chips"></div></fieldset>
+<label class="f"><span data-t="f.msg">Explica'ns el projecte</span><textarea id="msg" name="msg" maxlength="2000"></textarea></label>
 <div class="err" id="err" aria-live="polite"></div>
-<button class="btn r" type="submit">Enviar sol·licitud</button>
-<div id="ok" aria-live="polite"><b>Gràcies!</b> Hem preparat el missatge. Obre'l al teu correu per enviar-nos-el, o copia'l.
-<div class="acts"><a class="btn r" id="mailto" href="#">Obrir al correu</a><button class="btn soft" type="button" id="copy">Copiar el text</button></div></div>
+<button class="btn r" type="submit" data-t="f.send">Enviar sol·licitud</button>
+<div id="ok" aria-live="polite"><p data-th="ok"><b>Gràcies!</b> Hem preparat el missatge. Obre'l al teu correu per enviar-nos-el, o copia'l.</p>
+<div class="acts"><a class="btn r" id="mailto" href="#" data-t="ok.open">Obrir al correu</a><button class="btn soft" type="button" id="copy" data-t="ok.copy">Copiar el text</button></div></div>
 </form>
 </div></section>
 
 <section class="band faq" id="faq"><div class="in">
-<div><div class="lbl">FAQ</div><h2>Preguntes freqüents.</h2></div>
+<div><div class="lbl">FAQ</div><h2 data-t="faq.h2">Preguntes freqüents.</h2></div>
 <div id="qa"></div>
 </div></section>
 
 <footer><div class="in fin">
 <div class="big"><svg class="star fs" viewBox="0 0 100 100"><use href="#st" fill="currentColor"/></svg>Tuh Lab</div>
-<div class="meta"><a href="#serveis">Serveis</a><a href="#contacte">Contacte</a><a href="https://www.instagram.com/tuhlab.cc/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@tuhlab.cc" target="_blank" rel="noopener noreferrer">TikTok</a><span>© 2026 Tuh Lab · Girona</span></div>
+<div class="meta"><a href="#serveis" data-t="nav.svc">Serveis</a><a href="#contacte" data-t="nav.contact">Contacte</a><a href="https://www.instagram.com/tuhlab.cc/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@tuhlab.cc" target="_blank" rel="noopener noreferrer">TikTok</a><span>© 2026 Tuh Lab · Girona</span></div>
 </div></footer>
 
+<script src="js/i18n.js"></script>
 <script src="js/app.js"></script>
 <script src="vendor/three.min.js"></script>
 <script src="js/star.js"></script>
