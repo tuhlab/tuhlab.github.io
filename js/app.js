@@ -56,13 +56,13 @@ const f=document.getElementById('f'),v=id=>document.getElementById(id).value.tri
 let body='';
 f.addEventListener('submit',e=>{e.preventDefault();
  const er=document.getElementById('err');
- if(!v('nom')||!v('tel')){er.textContent=t('e.req');return}
+ if(!v('nom')||!v('tel')||!v('mail')){er.textContent=t('e.req');return}
  if(!/^[+0-9 ().-]{6,20}$/.test(v('tel'))){er.textContent=t('e.tel');return}
- if(v('mail')&&!/^[^@\s<>]+@[^@\s<>]+\.[^@\s<>]+$/.test(v('mail'))){er.textContent=t('e.mail');return}
+ if(!/^[^@\s<>]+@[^@\s<>]+\.[^@\s<>]+$/.test(v('mail'))){er.textContent=t('e.mail');return}
  for(const k of ['empresa','nom','tel','mail','msg']){const el=document.getElementById(k);if(el.value.length>el.maxLength){er.textContent=t('e.long');return}}
  document.getElementById('err').textContent='';
  const sv=[...f.querySelectorAll('#chips input:checked')].map(c=>c.value);
- body=`${t('m.company')}: ${v('empresa')||'-'}\n${t('m.name')}: ${v('nom')}\n${t('m.phone')}: ${v('tel')}\n${t('m.mail')}: ${v('mail')||'-'}\n${t('m.svc')}: ${sv.join(', ')||'-'}\n\n${v('msg')}`;
+ body=`${t('m.company')}: ${v('empresa')||'-'}\n${t('m.name')}: ${v('nom')}\n${t('m.phone')}: ${v('tel')}\n${t('m.mail')}: ${v('mail')}\n${t('m.svc')}: ${sv.join(', ')||'-'}\n\n${v('msg')}`;
  document.getElementById('mailto').href='mailto:'+EM+'?subject='+encodeURIComponent((t('subj')+' · '+(v('empresa')||v('nom'))).replace(/[\r\n]+/g,' ').slice(0,120))+'&body='+encodeURIComponent(body);
  document.getElementById('ok').classList.add('show');
 });
